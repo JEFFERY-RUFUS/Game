@@ -1,0 +1,127 @@
+.find-booking-wrap {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.find-booking-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.find-booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.find-input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.find-input {
+  flex: 1;
+  text-transform: uppercase;
+}
+
+.find-submit-btn {
+  flex-shrink: 0;
+}
+
+.find-local-notice {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--parchment-light);
+  border: 2px dashed var(--bark);
+  border-radius: 4px;
+  font-size: 0.94rem;
+  color: var(--ink-mid);
+}
+
+.find-error-box {
+  padding: 12px 14px;
+  border-radius: 4px;
+  border: 2px solid #8b1e3b;
+  background: #fdecec;
+  color: #7b142f;
+  font-weight: 700;
+}
+
+.find-result-card {
+  padding: 18px;
+  background: #fffdf5;
+  border: 3px solid var(--forest-moss);
+  border-radius: 5px;
+  box-shadow: 0 4px 0 rgba(53, 55, 56, 0.2);
+}
+
+.find-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 2px dashed var(--bark);
+}
+
+.find-result-id {
+  font-size: 1rem;
+  color: var(--ink-dark);
+  background: var(--meadow-glow);
+  padding: 5px 10px;
+  border: 2px solid var(--ink-dark);
+  border-radius: 4px;
+}
+
+.find-result-grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.find-result-item {
+  background: var(--parchment-light);
+  border: 2px solid var(--bark);
+  border-radius: 4px;
+  padding: 10px 12px;
+}
+
+.find-result-date {
+  grid-column: span 2;
+}
+
+.find-result-item dt {
+  font-size: 0.7rem;
+  color: var(--bark-deep);
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.find-result-item dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink-dark);
+  word-break: break-word;
+}
+
+@media (max-width: 600px) {
+  .find-input-row {
+    flex-direction: column;
+  }
+
+  .find-submit-btn {
+    width: 100%;
+  }
+
+  .find-result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .find-result-date {
+    grid-column: span 1;
+  }
+}

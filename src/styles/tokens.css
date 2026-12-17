@@ -1,0 +1,85 @@
+@font-face {
+  font-family: 'Minecraft';
+  src: url('/assets/fonts/Minecraft.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Serif Text';
+  src: url('/assets/fonts/DMSerifText-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Serif Text';
+  src: url('/assets/fonts/DMSerifText-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Official Sprouts and Lands Palette (sampled from COLOR_PALETTE.png) */
+  --parchment-light: #f3f2c0;
+  --parchment: #f3e5c2;
+  --parchment-warm: #e8cfa6;
+  --parchment-edge: #dcb98a;
+
+  --wood-light: #c49a6c;
+  --wood-mid: #b68962;
+  --wood-dark: #aa7959;
+  --bark: #8c7369;
+  --bark-deep: #645552;
+
+  --ink-dark: #353738;
+  --ink-mid: #474a4b;
+  --ink-muted: #545959;
+
+  --meadow-glow: #e8eeaa;
+  --meadow-lime: #c0d470;
+  --meadow-sprout: #a4c263;
+  --meadow-leaf: #78a158;
+  --forest-moss: #67835c;
+  --forest-deep: #566560;
+
+  --sky-mint: #d6f1cd;
+  --sky-aqua: #9bd4c3;
+  --stream-mid: #7ba6b4;
+  --stream-blue: #577297;
+  --stream-deep: #4a588e;
+
+  --twilight-soft: #bcafde;
+  --twilight-mid: #867fb8;
+  --twilight-deep: #5c4e92;
+  --twilight-night: #504086;
+
+  --sun-gold: #eae178;
+  --sun-honey: #f2cf8c;
+  --sun-amber: #eeba77;
+  --sun-ochre: #d79e61;
+
+  --blossom-cream: #f3d8c5;
+  --blossom-pink: #d99a9a;
+  --blossom-rose: #bd757e;
+  --blossom-berry: #a35b70;
+  --blossom-plum: #713970;
+
+  /* Semantic tokens */
+  --bg-meadow: #e8eeaa;
+  --bg-cream: #f3e5c2;
+  --bg-twilight: #353738;
+  --surface-card: #f3e5c2;
+  --surface-card-alt: #e8cfa6;
+  --border-wood: #8c7369;
+  --border-ink: #353738;
+
+  --font-display: 'Minecraft', 'Courier New', monospace;
+  --font-body: 'DM Serif Text', Georgia, serif;
+
+  --nav-height: 74px;
+  --max-width: 1180px;
+}
